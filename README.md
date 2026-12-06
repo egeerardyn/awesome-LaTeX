@@ -1,4 +1,4 @@
-# Awesome LaTeX [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![License: CC BY-SA 4.0](https://img.shields.io/badge/License-CC%20BY--SA%204.0-lightgrey.svg?style=flat)](LICENSE.md)
+﻿# Awesome LaTeX [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![License: CC BY-SA 4.0](https://img.shields.io/badge/License-CC%20BY--SA%204.0-lightgrey.svg?style=flat)](LICENSE.md)
 
 ![LaTeX Logo](fig/latex-logo.svg)
 
@@ -237,6 +237,7 @@ Formatters keep the layout of your LaTeX source consistent, so that you can focu
 - [Mathpix](https://mathpix.com/) - OCR app and API that converts images and PDFs of printed or handwritten equations, tables, and text into LaTeX. Freemium; paid Pro and API.
 - [IguanaTex](https://github.com/Jonathan-LeRoux/IguanaTex) - PowerPoint add-in that inserts LaTeX equations typeset by your local TeX distribution and keeps the source with each shape, so you can edit and re-typeset it later. ![windows](fig/windows.svg) ![mac](fig/apple.svg) ![foss](fig/foss.svg)
 - [MathPoint](https://tex64.com/mathpoint) - PowerPoint and Word add-in that typesets LaTeX equations, TikZ figures and tables on a server, so no local TeX installation is needed. Freemium.
+- [Lifevor LaTeX to Word Equation](https://lifevor.com/en/tools/latex-to-word-equation/) - Browser-local LaTeX equation converter outputting Microsoft Word MathML clipboard snippets and downloadable native OMML `.docx` files with zero uploads or add-ins.
 
 ## LaTeX-compatible GUI tools
 
@@ -383,3 +384,4 @@ The icons indicating Mac, Linux and Windows compatibility show when a program is
 All trademarks are property of their respective owners.
 
 [awesome]: https://cdn.jsdelivr.net/gh/sindresorhus/awesome@d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg
+
