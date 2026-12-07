@@ -308,6 +308,7 @@ Typically, it is easier to get to work with `pdflatex` than PSTricks is.
 
 - [Comprehensive LaTeX symbol list](https://www.ctan.org/tex-archive/info/symbols/comprehensive/) - Very extensive list of symbols for LaTeX. Available in [A4](https://mirrors.ctan.org/info/symbols/comprehensive/symbols-a4.pdf) and [letter](https://mirrors.ctan.org/info/symbols/comprehensive/symbols-letter.pdf) sizes.
 - [Detexify](https://detexify.kirelabs.org/classify.html) - You draw the symbol and this site/app will tell you the LaTeX command.
+- [Survey of LaTeXLATE​X Math Typesetting Habits](https://akizumifox.github.io/latex-math-habits/) - Presents differnt variations to typeset something in LaTeX.
 
 ## Resources
 
