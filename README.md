@@ -182,6 +182,7 @@ Language servers bring IDE features (completion, diagnostics, navigation, and mo
 - [Biber](https://ctan.org/pkg/biber) - Modern bibliography processor for biblatex, with Unicode support and more flexible sorting than BibTeX. ![foss](fig/foss.svg)
 - [BiblioAudit](https://github.com/Official-Satyam-Tiwari/Reference-Architect) - Command-line tool to check, verify, and repair citations in BibTeX files across 12+ academic databases. ![mac](fig/apple.svg) ![windows](fig/windows.svg) ![linux](fig/linux.svg) ![foss](fig/foss.svg)
 - [latexci BibTeX tools](https://latexci.com/tools/bibtex) - Browser-based .bib cleaner (removes duplicates, normalizes author names, escapes special characters) plus DOI, arXiv, PubMed and ISBN to BibTeX lookups, with no install and no account. ![foss](fig/foss.svg)
+- [LabShelf](https://github.com/labshelf/labshelf) - VS Code extension (also a browser extension and terminal app) that combines a paper library, computational notes and LaTeX/Typst writing, with citations that show why you cited a passage. Compiles LaTeX with your own TeX install. Local-first. ![foss](fig/foss.svg)
 
 ## Build Tools
 
