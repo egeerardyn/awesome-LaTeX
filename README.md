@@ -156,7 +156,7 @@ Online editors that allow you to edit documents collaboratively.
 - [VerbTeX](https://verbosus.com/) - LaTeX editor for the browser plus native Android, iOS, and Windows apps, with optional offline compilation on device. Freemium.
 - [Murfy](https://www.murfy.ai/en) - Online LaTeX editor with real-time collaboration and built-in AI assistance for writing and error fixing. Freemium.
 - [Aldine](https://aldine.dev) - Self-hosted online editor with real-time collaboration in which every project is a Git repository, with branches in the editor and push/pull to GitHub, GitLab and Gitea. ![foss](fig/foss.svg)
-- [Ayakaleaf Pro](https://github.com/ayaka-notes/ayakaleaf-pro) - Self-hosted drop-in replacement for Overleaf Community Edition that adds track changes, SSO (LDAP, SAML, OAuth 2.0), two-way GitHub, GitLab and Dropbox sync, sandboxed compilation, Zotero and Mendeley integration, and an AI assistant. ![foss](fig/foss.svg)
+- [Ayakaleaf Pro](https://github.com/ayaka-notes/ayakaleaf-pro) - Free, open-source alternative to Overleaf Server Pro, built on Overleaf Community Edition: track changes and review, full project history, SSO (LDAP, SAML, OAuth 2.0), admin panel with audit logs, Git bridge, two-way GitHub, GitLab, Gitea and Dropbox sync, Zotero and Mendeley integration, sandboxed compiles, template gallery, Pandoc import/export, an AI assistant and an MCP server for AI agents. ![foss](fig/foss.svg)
 
 ## Language Servers
 
