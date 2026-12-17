@@ -102,7 +102,6 @@ Some of the most awesome editor for LaTeX do just that: edit LaTeX.
 - [Texpile](https://texpile.com) - Free and open-source desktop editor that edits LaTeX visually (like LyX) or by source with IntelliSense, with local compilation and built-in Git. Also supports Typst and Markdown. ![foss](fig/foss.svg)
 - [LaTeX Editor](https://github.com/s-balli/latex-editor) - Single-executable desktop editor with live PDF preview, two-way SyncTeX, LaTeX-aware spell checking, and one-key project snapshots written as a standard Git repository. Needs a separate TeX distribution. ![windows](fig/windows.svg) ![linux](fig/linux.svg) ![foss](fig/foss.svg)
 - [ModernTex](https://purplelink.llc/moderntex/) - Native macOS LaTeX editor for academic writing, with synced source and PDF, plain-language error messages, submission-readiness checks, a visual TikZ designer and a table editor. Free 7-day trial, then a one-time $19.99. ![mac](fig/apple.svg)
-- [SaTeX](https://eagleoutice.github.io/satex-analyzer/) - Web-based editor allowing WYSIWG PDF editing. ![foss](fig/foss.svg)
 
 ### General purpose text editors
 
@@ -157,7 +156,7 @@ Online editors that allow you to edit documents collaboratively.
 - [VerbTeX](https://verbosus.com/) - LaTeX editor for the browser plus native Android, iOS, and Windows apps, with optional offline compilation on device. Freemium.
 - [Murfy](https://www.murfy.ai/en) - Online LaTeX editor with real-time collaboration and built-in AI assistance for writing and error fixing. Freemium.
 - [Aldine](https://aldine.dev) - Self-hosted online editor with real-time collaboration in which every project is a Git repository, with branches in the editor and push/pull to GitHub, GitLab and Gitea. ![foss](fig/foss.svg)
-- [Ayakaleaf Pro](https://github.com/ayaka-notes/ayakaleaf-pro) - Free, open-source alternative to Overleaf Server Pro, built on Overleaf Community Edition: track changes and review, full project history, SSO (LDAP, SAML, OAuth 2.0), admin panel with audit logs, Git bridge, two-way GitHub, GitLab, Gitea and Dropbox sync, Zotero and Mendeley integration, sandboxed compiles, template gallery, Pandoc import/export, an AI assistant and an MCP server for AI agents. ![foss](fig/foss.svg)
+- [Ayakaleaf Pro](https://github.com/ayaka-notes/ayakaleaf-pro) - Free, self-hosted alternative to Overleaf Server Pro, built on Overleaf Community Edition, with track changes, SSO, Git sync, and Zotero and Mendeley integration. ![foss](fig/foss.svg)
 
 ## Language Servers
 
@@ -224,6 +223,7 @@ Formatters keep the layout of your LaTeX source consistent, so that you can focu
 - [Badness](https://github.com/jolars/badness) - Error-tolerant LaTeX linter with rich diagnostics and source snippets (also a formatter and language server). ![foss](fig/foss.svg)
 - [latex2arxiv](https://github.com/YuZh98/latex2arxiv) - CLI tool that prepares a LaTeX project for arXiv submission: prunes unreachable files, strips draft markup, validates the bibliography, and catches desk-rejection errors before upload. Also available as a GitHub Action and MCP server for AI agents. ![windows](fig/windows.svg) ![linux](fig/linux.svg) ![mac](fig/apple.svg) ![foss](fig/foss.svg)
 - [paper-preflight](https://github.com/amos689/paper-preflight) - Checks every cited reference of a LaTeX project against Crossref, dblp, arXiv, DataCite, PubMed and OpenAlex records (existence, metadata mismatches, retractions) and reports undefined, duplicate and unused citation keys. Also available as a pre-commit hook, GitHub Action and MCP server. ![windows](fig/windows.svg) ![linux](fig/linux.svg) ![mac](fig/apple.svg) ![foss](fig/foss.svg)
+- [SaTeX](https://eagleoutice.github.io/satex-analyzer/) - Static analyzer that interprets TeX without typesetting it: lints with quick-fixes, finds unused or missing macros, and explains definitions. Includes a language server and browser-based visual editor. ![foss](fig/foss.svg)
 
 ### Tools centered around equations
 
