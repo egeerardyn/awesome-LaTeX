@@ -305,6 +305,7 @@ Typically, it is easier to get to work with `pdflatex` than PSTricks is.
 - [Ultimate Beamer Theme List](https://github.com/martinbjeldbak/ultimate-beamer-theme-list) - Links to various beamer themes along with PDF previews.
 - [LaTeX Beamer Theme Overview](https://github.com/UweZiegenhagen/LaTeX-Beamer-Theme-Overview/blob/main/OVERVIEW.md) - Visual overview of beamer themes included in TeXLive.
 - [TeXtured](https://github.com/jdujava/TeXtured) - A typographically elegant, clean, and structured LaTeX template (primarily intended for theses).
+- [BookTemplatesPro](https://booktemplatespro.com) - Editable LaTeX book interior and wraparound cover templates for Amazon KDP paperbacks, with sample PDFs and a free spine/gutter calculator.
 
 ## Symbols
 
