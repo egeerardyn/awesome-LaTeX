@@ -32,11 +32,14 @@ When handling links, agents must follow these strict rules:
 
 [CONTRIBUTING.md](CONTRIBUTING.md) is the source of truth for what may be added; follow its inclusion criteria. In short:
 - Fill in the [pull request template](.github/pull_request_template.md) completely and truthfully. That includes disclosing **AI use** (you are an AI agent, so say so, plus how a human was involved) and any **affiliation** with the tool.
+- Do not open pull requests for paid placements or promotion campaigns, even disclosed ones. They are closed.
+- Search open and closed pull requests for the tool first. If one is open, do not open another.
 - One item per pull request. Do not touch unrelated lines, reorder existing entries or reflow the file.
-- Entry format: `- [Name](link) - Description.`, one line, capitalised, ending with a period, at the bottom of the most relevant section.
+- Entry format: `- [Name](link) - Description.`, one line, under about 200 characters, capitalised, ending with a period, at the bottom of the most relevant section.
 - Badges: `![foss]` only for open-source software (check for a LICENSE file). Platform badges `![mac]`, `![linux]`, `![windows]` only when the tool is *not* cross-platform (see the Legend in README.md).
 - Mark paid or freemium tools in the description.
-- Projects should have about 3 months of public history. If yours does not, argue for the exception in the pull request instead of omitting the fact.
+- Software and services should have about 3 months of public history; give the first release date with evidence. If yours does not, argue for the exception in the pull request instead of omitting the fact.
+- GitHub projects should have about 50 stars, or other evidence that people unaffiliated with the project use it. Never inflate or invent such numbers.
 - Do not submit tools you have not verified exist and work as described; never invent features, prices or URLs.
 
 ## Checks before opening a pull request
