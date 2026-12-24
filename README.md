@@ -204,6 +204,7 @@ Compiling LaTeX documents can be tedious, build tools help you to manage the com
 - [Pandoc](https://pandoc.org) - This program converts almost any document format (LaTeX, DOC, markdown, etc.) to almost any other format. A great tool to aid workflows where multiple formats are used. ![foss](fig/foss.svg)
 - [SciTeX Writer](https://github.com/scitex-ai/scitex-writer) - Manuscript compilation system with templates for manuscripts, revisions, and supplementary materials, plus figure, table, and citation handling, and an MCP server (38 tools). ![foss](fig/foss.svg)
 - [Kroki](https://kroki.io) - Unified HTTP API that renders text-based diagrams, including PGF/TikZ, to SVG, PNG, or PDF. Self-hostable. ![foss](fig/foss.svg)
+- [Quarto](https://github.com/quarto-dev/quarto-cli) - Open-source scientific and technical publishing system built on Pandoc, producing PDF via LaTeX as well as HTML, Word and other formats. ![foss](fig/foss.svg)
 
 ### Formatters
 
