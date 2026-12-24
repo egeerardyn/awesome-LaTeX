@@ -157,6 +157,7 @@ Online editors that allow you to edit documents collaboratively.
 - [Murfy](https://www.murfy.ai/en) - Online LaTeX editor with real-time collaboration and built-in AI assistance for writing and error fixing. Freemium.
 - [Aldine](https://aldine.dev) - Self-hosted online editor with real-time collaboration in which every project is a Git repository, with branches in the editor and push/pull to GitHub, GitLab and Gitea. ![foss](fig/foss.svg)
 - [Ayakaleaf Pro](https://github.com/ayaka-notes/ayakaleaf-pro) - Free, self-hosted alternative to Overleaf Server Pro, built on Overleaf Community Edition, with track changes, SSO, Git sync, and Zotero and Mendeley integration. ![foss](fig/foss.svg)
+- [Bibby](https://trybibby.com) - Online LaTeX editor that generates TikZ and PGFPlots source from descriptions and edits documents via in-project AI chat, with around 6000 templates and full `.tex` export. Freemium: free tier is available.
 
 ## Language Servers
 
