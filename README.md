@@ -266,6 +266,7 @@ Formatters keep the layout of your LaTeX source consistent, so that you can focu
 - [csv2latex](https://freshmeat.sourceforge.net/projects/csv2latex) - Converts CSV files from your favorite programs to LaTeX `tabular`s. ![linux](fig/linux.svg) ![mac](fig/apple.svg)
 - [Tables Generator](https://www.tablesgenerator.com) - This website provides a graphical interface to input your table and produces properly-formatted code for LaTeX, Markdown, HTML, etc.
 - [pgfplotstable](https://www.ctan.org/pkg/pgfplotstable?lang=en) - This package displays numerical tables rounded to desired precision in various display formats. It can even read CSV files to include directly in your LaTeX document.
+- [Booktabs Studio](https://draftledger.store/products/booktabs-studio) - VS Code and Cursor extension that converts CSV, TSV, Markdown and JSON into booktabs LaTeX tables. Freemium.
 
 ### Graphics
 
