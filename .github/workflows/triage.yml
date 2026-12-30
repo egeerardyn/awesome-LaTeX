@@ -1,0 +1,28 @@
+name: PR triage
+
+# pull_request_target gives a token that can close pull requests from forks.
+# Never check out or run code from the pull request here.
+on:
+  pull_request_target:
+    branches: [master]
+    # Not `reopened`, so that a maintainer can overrule a closure by reopening.
+    types: [opened]
+
+permissions:
+  contents: read
+  pull-requests: write
+
+jobs:
+  triage:
+    runs-on: ubuntu-latest
+    steps:
+      # Checks out the base branch, not the pull request.
+      - uses: actions/checkout@v7
+        with:
+          sparse-checkout: .github
+          persist-credentials: false
+      - uses: actions/github-script@v9
+        with:
+          script: |
+            const { run } = require(`${process.env.GITHUB_WORKSPACE}/.github/scripts/triage.js`);
+            await run({ github, context, core });
