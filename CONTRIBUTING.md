@@ -26,7 +26,7 @@ Apart from suggesting a particular item, you should also inform your readers *wh
 
 ## Inclusion criteria
 
-These criteria apply to every new entry. Fill in the whole [pull request template](.github/pull_request_template.md), including its checklist. Pull requests that skip it or leave placeholders in it are closed.
+These criteria apply to every new entry. Fill in the whole [pull request template](.github/pull_request_template.md), including its checklist. Pull requests that skip it or leave placeholders in it are closed. New pull requests that drop the template's headings, or that are paid placements, are closed automatically.
 
 - **LaTeX first.** The entry must be made for LaTeX users, or be a widely used tool with solid LaTeX support (such as Pandoc or Zotero). General multi-tool websites, and research or writing suites where LaTeX is one feature among many, are not a fit.
 - **No paid placements.** Pull requests that are part of a promotion campaign, or that earn you a reward if they are accepted, are closed, even when this is disclosed. Working for the project you add is fine; being paid for the listing is not.

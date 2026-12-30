@@ -31,6 +31,12 @@ jobs:
           export npm_config_before="$(date -u -d '7 days ago' +%Y-%m-%d)"
           npx --yes awesome-lint@latest
 
+  triage-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: node --test .github/scripts/triage.test.js
+
   new-links:
     # Only the links a pull request adds are checked here; links.yml checks everything weekly.
     if: github.event_name == 'pull_request'
