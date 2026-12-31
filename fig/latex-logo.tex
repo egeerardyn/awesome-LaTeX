@@ -1,0 +1,16 @@
+% Source of latex-logo.svg. To regenerate, run inside fig/:
+%   latex latex-logo.tex
+%   dvisvgm --no-fonts --bbox=papersize --scale=7 --output=latex-logo.svg latex-logo.dvi
+\documentclass[border=3pt]{standalone}
+% White outline keeps the black letters readable on dark backgrounds.
+\providecommand\outline{white}
+\begin{document}
+% All outlines first, then the letters on top, so no outline cuts into a neighbour.
+\leavevmode
+\rlap{%
+  \special{dvisvgm:raw <g stroke='\outline' stroke-width='1.4' stroke-linejoin='round'>}%
+  \LaTeX
+  \special{dvisvgm:raw </g>}%
+}%
+\LaTeX
+\end{document}
