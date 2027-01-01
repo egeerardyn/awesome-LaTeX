@@ -205,6 +205,7 @@ Compiling LaTeX documents can be tedious, build tools help you to manage the com
 - [SciTeX Writer](https://github.com/scitex-ai/scitex-writer) - Manuscript compilation system with templates for manuscripts, revisions, and supplementary materials, plus figure, table, and citation handling, and an MCP server (38 tools). ![foss](fig/foss.svg)
 - [Kroki](https://kroki.io) - Unified HTTP API that renders text-based diagrams, including PGF/TikZ, to SVG, PNG, or PDF. Self-hostable. ![foss](fig/foss.svg)
 - [Quarto](https://github.com/quarto-dev/quarto-cli) - Open-source scientific and technical publishing system built on Pandoc, producing PDF via LaTeX as well as HTML, Word and other formats. ![foss](fig/foss.svg)
+- [OmniDoc](https://omnidoc.top/) - Layout-preserving translator and office suite for native LaTeX (`.tex` / arXiv archives) and academic PDFs across 259 languages, keeping math equations, tables, and citations intact with bilingual PDF output and a local MCP server. Freemium. ![windows](fig/windows.svg) ![linux](fig/linux.svg) ![mac](fig/apple.svg)
 
 ### Formatters
 
